@@ -1,0 +1,68 @@
+[
+  {
+    "relative_path": "mechanical/step/Chasis v26.step",
+    "source_file": "Chasis v26.step.bin",
+    "sha256": "63663466d3b04e26ef8f7af751d75743d1503bbb28ea84924f0bb2e850d23255",
+    "bytes": 325639
+  },
+  {
+    "relative_path": "mechanical/step/Coil Wheel v1.step",
+    "source_file": "Coil Wheel v1.step.bin",
+    "sha256": "0c2a94dd6c568ff26433c1a266a275727cd36e885af51fe91bdcb820b1cdd993",
+    "bytes": 10876
+  },
+  {
+    "relative_path": "mechanical/step/Magnet spinner v5.step",
+    "source_file": "Magnet spinner v5.step.bin",
+    "sha256": "76e055fc2c8215aedd1c0c60ebd301e4ca1f36160114d0f99a84753dcd794453",
+    "bytes": 370468
+  },
+  {
+    "relative_path": "mechanical/step/Wheel v3.step",
+    "source_file": "Wheel v3.step.bin",
+    "sha256": "9e2a02a4b70bec0e243f7f182c98a3f54c8faf8b3268bcdce4d4f52cdfb07fc0",
+    "bytes": 1409733
+  },
+  {
+    "relative_path": "mechanical/stl/Chasis v27.stl",
+    "source_file": "Chasis v27.stl",
+    "sha256": "cc7ba54ae940677260f22aad03b38b669eeb33729811caac1801132e6a6d6388",
+    "bytes": 349484
+  },
+  {
+    "relative_path": "mechanical/stl/Coil Wheel v2.stl",
+    "source_file": "Coil Wheel v2.stl",
+    "sha256": "bdabd52dc34785b3f6f899750fb74da599c3812b19a08074ba6927c9177a1692",
+    "bytes": 61684
+  },
+  {
+    "relative_path": "mechanical/stl/Magnet spinner v6.stl",
+    "source_file": "Magnet spinner v6.stl",
+    "sha256": "940e07b6badb9bfb76f228189187df853b12c6a5c06447bab8218c1d7dcc250d",
+    "bytes": 119684
+  },
+  {
+    "relative_path": "mechanical/stl/Wheel v5.stl",
+    "source_file": "Wheel v5.stl",
+    "sha256": "7d0bb74def6017504bf268bb3f85ed94b8ac940b38097d50763d19e531db5de5",
+    "bytes": 230484
+  },
+  {
+    "relative_path": "models/EOM_Model_Block_Diagram_Final.slx",
+    "source_file": "EOM_Model_Block_Diagram_Final.slx",
+    "sha256": "3d5d280f8070e910efe00fc5a4087b956bd631c3290f194fd8d5e0fd45f4cbd0",
+    "bytes": 322033
+  },
+  {
+    "relative_path": "models/EOM_Model_Block_Diagram_Latest_Version.slx",
+    "source_file": "EOM_Model_Block_Diagram_Latest_Version.slx",
+    "sha256": "0529060c48c65583191dae2c2f6a0db0fe212ea9b86667754940ba45280c464e",
+    "bytes": 139598
+  },
+  {
+    "relative_path": "models/combined_car_simulation_with_current.m",
+    "source_file": "combined_car_simulation_with_current.m.txt",
+    "sha256": "99fa8b3da7ec8ef3510cce196da3be02dd9e077eda154c2f024b747266e7748b",
+    "bytes": 1813
+  }
+]
